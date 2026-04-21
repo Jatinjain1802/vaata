@@ -1,0 +1,163 @@
+.not-found-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    width: 100vw;
+    background-color: #f8f9fa;
+    text-align: center;
+    font-family: 'Inter', sans-serif;
+    padding: 2rem;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 9999;
+}
+
+.not-found-content {
+    background: #ffffff;
+    padding: 3.5rem 3rem;
+    border-radius: 16px;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -1px rgba(0, 0, 0, 0.03);
+    max-width: 520px;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    animation: slideUp 0.5s ease-out;
+    border: 1px solid #e2e8f0;
+}
+
+.brand-logo {
+    margin-bottom: 2.5rem;
+}
+
+.brand-logo img {
+    height: 48px;
+    object-fit: contain;
+}
+
+.error-illustration {
+    position: relative;
+    margin-bottom: 2rem;
+}
+
+.circle-bg {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 120px;
+    height: 120px;
+    background: #fff7ed;
+    /* Light orange background matching standard ERP colors or Vaata brand likely orange based on logo name */
+    border-radius: 50%;
+    z-index: 1;
+}
+
+.error-code {
+    font-size: 6rem;
+    font-weight: 800;
+    line-height: 1;
+    position: relative;
+    z-index: 2;
+    color: #f97316;
+    /* Orange tint, assuming Vaata logo has orange */
+    text-shadow: 2px 2px 0px #fff;
+    margin: 0;
+    font-family: 'Outfit', sans-serif;
+    /* If available, else falls back */
+    letter-spacing: -2px;
+}
+
+.error-title {
+    font-size: 1.5rem;
+    color: #1e293b;
+    margin-bottom: 0.75rem;
+    font-weight: 700;
+}
+
+.error-message {
+    font-size: 0.95rem;
+    color: #64748b;
+    margin-bottom: 2rem;
+    line-height: 1.6;
+    max-width: 400px;
+}
+
+.home-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 12px 28px;
+    background: #0f172a;
+    /* Professional dark color */
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+    border-radius: 8px;
+    transition: all 0.2s ease;
+    font-size: 0.95rem;
+    cursor: pointer;
+    border: none;
+    box-shadow: 0 4px 6px -1px rgba(15, 23, 42, 0.1);
+}
+
+.home-button:hover {
+    background: #1e293b;
+    transform: translateY(-1px);
+    box-shadow: 0 10px 15px -3px rgba(15, 23, 42, 0.1);
+}
+
+.home-button:active {
+    transform: translateY(0);
+}
+
+.footer-links {
+    margin-top: 2rem;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    font-size: 0.875rem;
+    color: #94a3b8;
+}
+
+.footer-links span {
+    cursor: pointer;
+    transition: color 0.2s;
+}
+
+.footer-links span:hover {
+    color: #64748b;
+    text-decoration: underline;
+}
+
+.separator {
+    font-size: 0.5rem;
+    opacity: 0.5;
+    cursor: default !important;
+    text-decoration: none !important;
+}
+
+@keyframes slideUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media (max-width: 640px) {
+    .not-found-content {
+        padding: 2rem;
+    }
+
+    .error-code {
+        font-size: 5rem;
+    }
+}

@@ -1,0 +1,62 @@
+/* App.css */
+
+/* Global: Disabled buttons should show cursor not-allowed */
+button:disabled,
+button[disabled],
+input[type="button"]:disabled,
+input[type="submit"]:disabled,
+input[type="reset"]:disabled {
+  cursor: not-allowed !important;
+  pointer-events: auto !important;
+}
+
+/* Sidebar Overlay for Mobile */
+.sidebar-overlay {
+  background-color: rgba(0, 0, 0, 0.6);
+  z-index: 1048;
+  /* Just below sidebar (usually 1050) */
+  height: 100%;
+  width: 100%;
+  position: fixed;
+  top: 0;
+  left: 0;
+  display: none;
+  transition: all 0.2s ease-in-out;
+}
+
+.sidebar-overlay.opened {
+  display: block; 
+}
+
+/* Mobile Sidebar Visibility */
+.slide-nav .sidebar {
+  margin-left: 0 !important;
+  z-index: 1049;
+  background-color: #ffffff;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Hamburger Icon Animation */
+html.menu-opened .mobile_btn .bar-icon span:first-child {
+  transform: rotate(45deg);
+  top: 6px;
+  position: relative;
+}
+
+html.menu-opened .mobile_btn .bar-icon span:nth-child(2) {
+  display: none;
+}
+
+html.menu-opened .mobile_btn .bar-icon span:last-child {
+  transform: rotate(-45deg);
+  top: -1px;
+  position: relative;
+}
+
+/* Make sure mobile button is visible on small screens */
+@media (max-width: 991.98px) {
+  .header .mobile_btn {
+    display: block;
+    /* Ensure it's not hidden */
+  }
+}

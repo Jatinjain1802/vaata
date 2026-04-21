@@ -1,0 +1,26 @@
+Orders Table Schema:
+id                   | int(11)
+wa_phone             | varchar(32)
+customer_id          | varchar(20)
+status               | varchar(32)
+subtotal             | decimal(12,2)
+discount             | decimal(12,2)
+tax                  | decimal(12,2)
+total                | decimal(12,2)
+payment_method       | varchar(32)
+shipping_address     | text
+meta_json            | longtext
+created_at           | timestamp
+updated_at           | timestamp
+payment_status       | varchar(32)
+razorpay_order_id    | varchar(255)
+razorpay_payment_id  | varchar(255)
+coupon_code          | varchar(50)
+coupon_discount      | decimal(12,2)
+delivery_status      | varchar(32)
+processing_status    | enum('Received','In Process','Under Development','Out of Stock','Ready to Ship','On Hold','Cancelled')
+delivery_agent_id    | int(11)
+delivery_plan_id     | int(11)
+referred_by          | varchar(50)
+invoice_number       | varchar(50)
+invoice_path         | text

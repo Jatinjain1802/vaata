@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "394514391628",
+    "project_id": "vaata-notification",
+    "storage_bucket": "vaata-notification.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:394514391628:android:4217a5a6e4c02db21bcae9",
+        "android_client_info": {
+          "package_name": "com.Vaata"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCUVx4yhKJu5GtgBxmiyk4N7s53yjv5wwQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

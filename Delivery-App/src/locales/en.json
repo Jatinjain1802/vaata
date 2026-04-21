@@ -1,0 +1,1739 @@
+{
+  "mainTitle": "English (US)",
+  "login": {
+    "title1": "Login to your account",
+    "title2": "account",
+    "email": "Email",
+    "password": "Password",
+    "button": "Login",
+    "rememberMe": "Remember Me",
+    "signIn": "Sign in",
+    "forgotPassword": "Forgot the Password ?",
+    "pleaseWait": "please wait...",
+    "fingerPrintText": "Login with Fingerprint",
+    "biometricCancel": "Biometric cancelled",
+    "manuallyLogin": "Please login manually",
+    "biometricError": "Biometric error",
+    "requiredEmail": "Email is required",
+    "requiredPassword": "Password is required",
+    "validEmail": "Enter a valid email address",
+    "validPassword": "Password should be at least 6 characters",
+    "text1": "Login Successful 🎉",
+    "text2": "Welcome back!",
+    "invalidCredentials": "Invalid email",
+    "invalid": "Invalid email or password",
+    "deviceIdLock": "Device ID required for first login",
+    "deviceIdBlock": "Login not allowed from this device",
+    "defaultError": "Something went worng",
+    "error": "Error"
+  },
+  "verify": {
+    "instruction": "Code has been sent to your Email for Verification",
+    "resend": "Resend OTP",
+    "verify": "Verify",
+    "otp_sent": "OTP sent"
+  },
+  "common": {
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "save": "Save",
+    "edit": "Edit",
+    "success": "Success",
+    "error": "Error",
+    "retry": "Retry",
+    "copyright": "All rights reserved by Vaata",
+    "na": "N/A",
+    "orderNumber": "Order No",
+    "orderId": "Order ID",
+    "date": "Date",
+    "amount": "Amount",
+    "status": "Status",
+    "orderLoadError": "Could not load order details.",
+    "range": "Range",
+    "dateRange": "Date Range",
+    "paymentMode": "Payment Mode",
+    "transactionId": "Transaction ID",
+    "notes": "Notes",
+    "rejectionReason": "Rejection Reason",
+    "filterAndSort": "Filter & Sort",
+    "custom": "Custom"
+  },
+  "orders": {
+    "orderCount": "{{count}} Order",
+    "orderCount_plural": "{{count}} Orders",
+    "itemCount": "{{count}} item",
+    "itemCount_plural": "{{count}} items",
+    "title": "Orders",
+    "totalOrders": "Total Orders",
+    "totalCustomers": "Total Customers",
+    "totalRevenue": "Total Revenue",
+    "avgOrderValue": "Avg Order Value",
+    "searchPlaceholder": "Search orders by ID, name, phone...",
+    "status": {
+      "all": "All",
+      "completed": "Completed",
+      "pending": "Pending",
+      "cancelled": "Cancelled"
+    },
+    "sort": {
+      "title": "Sort",
+      "sortBy": "Sort By",
+      "date": "Date",
+      "amount": "Amount",
+      "status": "Status",
+      "order": "Order",
+      "ascending": "Ascending",
+      "descending": "Descending",
+      "done": "Done"
+    },
+    "dateFilter": {
+      "title": "Date",
+      "filterByDateRange": "Filter by Date Range",
+      "from": "From",
+      "to": "To",
+      "reset": "Reset",
+      "apply": "Apply",
+      "selectDate": "Select Date",
+      "today": "Today",
+      "yesterday": "Yesterday",
+      "thisMonth": "This Month",
+      "all": "All",
+      "errorStartAfterEnd": "Start date cannot be after end date"
+    },
+    "empty": {
+      "title": "No orders found",
+      "subtitle": "No Orders found yet"
+    },
+    "details": {
+      "title": "Order Details",
+      "orderNumber": "Order Number",
+      "date": "Date",
+      "items": "Items",
+      "amount": "Amount",
+      "customerDetails": "Customer Details",
+      "orderItems": "Order Items",
+      "paymentSummary": "Payment Summary",
+      "subtotal": "Subtotal",
+      "paymentMethod": "Payment Method",
+      "totalAmount": "Total Amount",
+      "qty": "Qty",
+      "type": "Type",
+      "noAddress": "No shipping address provided.",
+      "guest": "Guest",
+      "cash": "Cash",
+      "noPhone": "No phone provided",
+      "regular": "Product",
+      "unknownItem": "Unknown Item"
+    },
+    "loading": "Fetching Orders..."
+  },
+  "forgotPassword": {
+    "title": "Forgot Password",
+    "emailNotFound": "Email not found",
+    "OTPsend": "OTP sent to your email",
+    "InternalError": "Internal server error",
+    "description": "Please enter your email address to reset your password",
+    "sendText": "Send OTP"
+  },
+  "otpScreen": {
+    "instruction": "Code has been sent to your Email",
+    "resend": "Resend OTP",
+    "verify": "Verify",
+    "otpSent": "OTP sent ({{timer}}s)",
+    "incomplete": "Please enter all 6 digits of OTP",
+    "resendFailed": "Failed to resend OTP",
+    "internalError": "Internal server error",
+    "invalidEmail": "Invalid email",
+    "expiryOTP": "Invalid or expired OTP"
+  },
+  "newPassword": {
+    "title": "Create Your New Password",
+    "passwordPlaceholder": "Password",
+    "confirmPasswordPlaceholder": "Confirm Password",
+    "button": "Continue",
+    "passwordRequired": "Password is required",
+    "passwordMinLength": "Password should be at least 6 characters",
+    "confirmRequired": "Confirm Password is required",
+    "passwordMismatch": "Passwords do not match",
+    "successTitle": "Congratulations!",
+    "successMessage": "Your account is ready to use. You will be \n redirected to the Login Screen in a few seconds..",
+    "internalError": "Internal server error",
+    "resetSuccess": "Password reset successful"
+  },
+  "profile": {
+    "profile": "Profile",
+    "editProfile": "Edit Profile",
+    "notification": "Notification",
+    "security": "Security",
+    "language": "Language",
+    "privacyPolicy": "Privacy Policy",
+    "logout": "Logout",
+    "HelpCenter": "Help Center",
+    "ReportAnIssue": "Report an Issue",
+    "trackPerformance": "Track My Performance",
+    "logoutTitle": "Logout",
+    "logoutMessage": "Are you sure you want to log out?",
+    "logoutCancel": "Cancel",
+    "logoutConfirm": "Yes, Logout",
+    "logoutSuccessTitle": "Logged Out!",
+    "logoutSuccessMessage": "You have been logged out successfully. You will be redirected to the Login screen in a few seconds...",
+    "logoutErrorTitle": "Error",
+    "logoutErrorMessage": "Something went wrong while logging out.",
+    "changePhoto": "Change Photo",
+    "removePhoto": "Remove Photo",
+    "deleteTitle": "Delete Profile Picture",
+    "deleteMessage": "Are you sure you want to delete your profile picture?",
+    "updateSuccess": "Profile picture updated successfully",
+    "updateError": "Failed to upload profile picture",
+    "deleteSuccess": "Profile picture deleted successfully",
+    "deleteError": "Failed to delete profile picture",
+    "authError": "Authentication token missing"
+  },
+  "permissions": {
+    "galleryTitle": "Gallery Access Required",
+    "galleryMessage": "This app needs access to your gallery to allow you to select photos.",
+    "deniedTitle": "Permission Denied",
+    "deniedMessage": "You denied gallery access. You can enable it from settings if needed.",
+    "blockedTitle": "Permission Blocked",
+    "blockedMessage": "You have permanently denied gallery access. Please enable it from settings.",
+    "openSettings": "Open Settings",
+    "askMeLater": "Ask Me Later"
+  },
+  "editProfile": {
+    "personalInfo": "Personal Info",
+    "fullName": "Full Name",
+    "email": "Email",
+    "dob": "Date of Birth",
+    "selectDate": "Select Date",
+    "mobile": "Mobile",
+    "address": "Address",
+    "city": "City",
+    "state": "State",
+    "country": "Country",
+    "pinCode": "Pin Code",
+    "emergencyContact": "Emergency Contact",
+    "identityDetails": "Identity Details",
+    "drivingLicense": "Driving License",
+    "panCardNo": "PAN Card No",
+    "aadharNo": "Aadhar No",
+    "bankDetails": "Bank Details",
+    "bankName": "Bank Name",
+    "accountNumber": "Account Number",
+    "ifscCode": "IFSC Code",
+    "accountHolderName": "Account Holder Name",
+    "update": "Update"
+  },
+  "security": {
+    "biometric": "Biometric ID",
+    "twoFactor": "Two Factor Authentication",
+    "changePin": "Change PIN",
+    "changePassword": "Change Password",
+    "changePasswordSubtitle": "Enter your current and new password",
+    "oldPassword": "Old Password",
+    "newPassword": "New Password",
+    "confirmNewPassword": "Confirm New Password",
+    "oldPasswordPlaceholder": "Enter your old password",
+    "newPasswordPlaceholder": "Enter your new password",
+    "confirmPasswordPlaceholder": "Confirm your new password",
+    "oldPasswordRequired": "Old password is required",
+    "newPasswordRequired": "New password is required",
+    "confirmPasswordRequired": "Confirm password is required",
+    "passwordMismatch": "New passwords do not match",
+    "passwordMinLength": "Password should be at least 6 characters",
+    "changePasswordSuccess": "Password changed successfully",
+    "changePasswordError": "Failed to change password",
+    "conflictTitle": "Conflict",
+    "turnOffAuth": "First turn off authentication",
+    "turnOffBio": "First turn off biometric",
+    "error": "Error",
+    "biometricFail": "Failed to update biometric status",
+    "twoFactorFail": "Failed to update two-factor status"
+  },
+  "home": {
+    "title": "Home",
+    "expense": "Expense Claims",
+    "attendance": "Attendance",
+    "forms": "Forms",
+    "stockOnHand": "Stock On Hand",
+    "salesTarget": "Sales Target"
+  },
+  "attendance": {
+    "today": "Today's Attendance",
+    "active": "Active",
+    "done": "Done",
+    "checkIn": "CHECK IN",
+    "checkOut": "CHECK OUT",
+    "pending": "Pending",
+    "endShift": "End Shift",
+    "confirmTitle": "Confirm Checkout",
+    "confirmMessage": "Are you sure you want to mark your checkout time? This action cannot be undone.",
+    "yesCheckOut": "Yes, Check Out",
+    "completedTitle": "Shift Completed!",
+    "completedMessage": "You have successfully checked out. Have a great day!",
+    "summary": "Summary",
+    "records": "Records",
+    "calendarView": "Calendar View",
+    "listView": "List View",
+    "leaveHistoryLabel": "Leave History",
+    "breakdown": "Attendance Breakdown",
+    "selectMonth": "Select Month",
+    "tapToChange": "Tap to change month",
+    "loading": "Loading data...",
+    "noData": "No Data Available",
+    "noRecords": "No records found",
+    "leaveApplication": "Leave Application",
+    "tooltip": {
+      "title": "Data Explained",
+      "present": "Full days worked.",
+      "absent": "Days with no work or leave record.",
+      "leave": "Approved full-day leaves.",
+      "halfDay": "Days marked as half-day work.",
+      "rejected": "Leave requests that were denied.",
+      "pending": "Leaves awaiting admin approval."
+    },
+    "status": {
+      "all": "All",
+      "present": "Present",
+      "absent": "Absent",
+      "leave": "Leave",
+      "halfDay": "Half Day",
+      "pending": "Pending",
+      "late": "Late",
+      "rejected": "Rejected",
+      "approved": "Approved"
+    },
+    "leaveHistoryDetails": {
+      "rejectionDetails": "Rejection Details",
+      "approvalDetails": "Approval Details",
+      "approvedBy": "Approved By:",
+      "rejectedBy": "Rejected By:",
+      "date": "Date:",
+      "noHistory": "No leave history found"
+    },
+    "recordCard": {
+      "totalHours": "Total Hours",
+      "type": "Type:",
+      "duration": "Duration:",
+      "session": "Session:",
+      "reason": "Reason:",
+      "statusLabel": "Status:",
+      "adminRemarks": "Admin Remarks:"
+    },
+    "summaryDetails": {
+      "breakdown": "Breakdown",
+      "subtitle": "Detailed statistics for selected month",
+      "scheduledWorkingDays": "Scheduled Working Days",
+      "presentFull": "Present (Full Days)",
+      "halfDays": "Half Days",
+      "absent": "Absent",
+      "leavesApproved": "Leaves Approved (Include Half Days)",
+      "leavesRejected": "Leaves Rejected",
+      "leavesPending": "Leaves Pending",
+      "daysWorked": "Days Worked",
+      "attendanceRate": "Attendance",
+      "totalHours": "Total Hours",
+      "dailyAvg": "Daily Avg"
+    },
+    "calendar": {
+      "legend": "Status Legend:",
+      "holidayDetails": "Holiday Details",
+      "absentMessage": "You were marked absent on this day.\nNo attendance record was found.",
+      "understood": "Understood",
+      "markOut": "Mark Out",
+      "close": "Close",
+      "attendanceDetails": "Attendance Details",
+      "leavesDetails": "Leave Details",
+      "halfDayDetails": "Half Day Details"
+    },
+    "leaveForm": {
+      "title": "Leave Application",
+      "type": "Leave Type *",
+      "selectType": "Select Type",
+      "halfDayLabel": "Select Half Day *",
+      "firstHalf": "First Half",
+      "secondHalf": "Second Half",
+      "startDate": "Start Date *",
+      "endDate": "End Date *",
+      "reason": "Reason *",
+      "submit": "Submit Leave",
+      "cancel": "Cancel",
+      "missingFields": "Missing Fields",
+      "missingFieldsMsg": "All fields are required.",
+      "invalidDate": "Invalid Date",
+      "endDateEarlier": "End date cannot be earlier than start date.",
+      "futureDateRequired": "You cannot apply for leave for the current Date and previous Date. Please select a future date.",
+      "sundayError": "You cannot apply for leave on a Sunday.",
+      "holidayError": "You cannot apply for leave on {{holiday}}. Please select a valid working day.",
+      "sundayStartError": "Your leave cannot start on a Sunday. Please select a valid working day.",
+      "incompleteSelection": "Incomplete Selection",
+      "halfDaySelectionRequired": "Please select First Half or Second Half.",
+      "overlapError": "Overlap Detected",
+      "overlapMsg": "You have already applied for leave on these dates.",
+      "submitSuccess": "Leave request submitted!",
+      "submissionFailed": "Submission Failed",
+      "submissionFailedMsg": "Failed to submit leave request completely. Please try again.",
+      "companyHoliday": "a Company Holiday",
+      "types": {
+        "casual": "Casual",
+        "sick": "Sick",
+        "other": "Other",
+        "halfDay": "Half Day"
+      }
+    }
+  },
+  "drawer": {
+    "orders": "Orders",
+    "marketingCollaterals": "Marketing Collaterals",
+    "stockManagement": "Stock Management",
+    "salesTarget": "Sales Target"
+  },
+  "addExpense": {
+    "category": "Category",
+    "amount": "Amount",
+    "description": "Description",
+    "receipt": "Receipts",
+    "uploadReceipt": "Upload Receipts",
+    "selectCategory": "Select Category",
+    "submit": "Submit Expense",
+    "date": "Expense Date",
+    "detail": "Details",
+    "text1": "Expense submitted!",
+    "error1": "Failed to submit",
+    "optional": "Optional",
+    "limitExceeded": "Limit Exceeded",
+    "limitMessage": "Only {{count}} image(s) added. Max 4 allowed.",
+    "maxLimitReached": "Maximum Limit Reached (4)",
+    "submitting": "Submitting...",
+    "submissionFailed": "Submission Failed",
+    "failedMessage": "Failed to submit expense. Please try again.",
+    "permissionRequired": "Permission Required",
+    "cameraPermissionMessage": "Camera access is required to take a photo.",
+    "requiredFields": "Required Fields Missing",
+    "requiredMessage": "Category and Amount are required to submit the expense.",
+    "amountError": "Amount cannot be 0 or negative"
+  },
+  "claimCard": {
+    "receipts": "Receipts",
+    "receipt": "Receipt",
+    "view": "View",
+    "rejectionDetails": "Rejection Details",
+    "reason": "Reason:",
+    "notProvided": "Not provided",
+    "rejectedBy": "Rejected By:",
+    "approvedBy": "Approved By:",
+    "approvalDetails": "Approval Details",
+    "date": "Date:",
+    "expense": "Expense"
+  },
+  "deleteModal": {
+    "confirmTitle": "Are you sure?",
+    "confirmMessage": "Do you really want to delete this claim?",
+    "delete": "Delete",
+    "cancel": "Cancel",
+    "deletedSuccess": "Deleted Successfully",
+    "deleteFailed": "Failed to delete. Try again."
+  },
+  "filterModal": {
+    "title": "Filter Records",
+    "from": "From:",
+    "to": "To:",
+    "selectDate": "Select Date",
+    "applyFilter": "Apply Filter",
+    "resetFilter": "Reset Filter",
+    "errorDates": "Please select both dates.",
+    "errorDateRange": "Start date cannot be after end date."
+  },
+  "updateExpense": {
+    "update": "Update Expense",
+    "updatedSuccess": "Expense updated!",
+    "updateFailed": "Failed to update expense"
+  },
+  "expenseClaims": {
+    "tabs": {
+      "claims": "Claims",
+      "addExpense": "Add Expense"
+    },
+    "summary": {
+      "totalClaims": "Total Claims",
+      "totalClaimed": "Total Claimed",
+      "rejected": "Rejected",
+      "finalClaim": "Final Claim"
+    },
+    "searchPlaceholder": "Search by code, category, or description",
+    "buttons": {
+      "date": "Date",
+      "sort": "Sort",
+      "addExpense": "Add Expense"
+    },
+    "sortModal": {
+      "title": "Sort Expenses",
+      "sortBy": "Sort By",
+      "order": "Order",
+      "ascending": "Ascending",
+      "descending": "Descending",
+      "done": "Done"
+    },
+    "errors": {
+      "loadFailed": "Failed to load expenses. Please try again."
+    },
+    "empty": {
+      "noClaims": "No expense claims found"
+    },
+    "status": {
+      "all": "All",
+      "approved": "Approved",
+      "pending": "Pending",
+      "rejected": "Rejected"
+    }
+  },
+  "categories": {
+    "fuel": "Fuel",
+    "travel": "Travel",
+    "food": "Food",
+    "others": "Others"
+  },
+  "deliveryplan": {
+    "title": "Delivery Plan",
+    "subtitle": "View and manage your daily order deliveries",
+    "deliveryDetails": "Delivery Details",
+    "routeMap": "Route Map",
+    "requestHistory": "Request History"
+  },
+  "reports": {
+    "title": "Reports",
+    "searchPlaceholder": "Search reports...",
+    "active": "Active",
+    "records": "records",
+    "noReportsFound": "No reports found",
+    "adjustSearch": "Try adjusting your search or filters",
+    "orderReport": {
+      "title": "Order Report",
+      "description": "Complete order data with status breakdown"
+    },
+    "leadsReport": {
+      "title": "Leads Report",
+      "description": "All leads generated with status"
+    },
+    "paymentReport": {
+      "title": "Payment Report",
+      "description": "Payment transactions and collection history"
+    },
+    "attendanceReport": {
+      "title": "Attendance Report",
+      "description": "Attendance records and time tracking"
+    },
+    "expenseReport": {
+      "title": "Expense Report",
+      "description": "Expense claims with receipts and approvals"
+    },
+    "visitReport": {
+      "title": "Visit Report",
+      "description": "Customer visit records and location tracking"
+    },
+    "stockReport": {
+      "title": "Stock Report",
+      "description": "Stock inventory levels and movements"
+    },
+    "collectionReport": {
+      "title": "Collection Report",
+      "description": "Payment collections and outstanding amounts"
+    },
+    "performanceReport": {
+      "title": "Performance Report",
+      "description": "Performance metrics, KPIs and analytics"
+    },
+    "marketingCollateralReport": {
+      "title": "Marketing Collateral Report",
+      "description": "Track marketing collateral requests and status"
+    },
+    "deliveryPlanReport": {
+      "title": "Delivery Plan Report",
+      "description": "Daily plan and activity tracking"
+    },
+    "demoProductHandoverReport": {
+      "title": "Demo Products Handover Report",
+      "description": "View and manage demo product handovers"
+    },
+    "customerRegistrationReport": {
+      "title": "Customer Registration Report",
+      "description": "Analysis of customer registrations and KYC status"
+    },
+    "previousReports": {
+      "title": "Previous Reports",
+      "description": "View previously generated reports"
+    }
+  },
+  "expenseReportScreen": {
+    "title": "Expense Report",
+    "all": "All",
+    "daily": "Daily",
+    "weekly": "Weekly",
+    "monthly": "Monthly",
+    "approved": "Approved",
+    "pending": "Pending",
+    "rejected": "Rejected",
+    "selectMonth": "Select Month",
+    "tapToChange": "Tap to change month",
+    "weeklyBreakdown": "Weekly Breakdown",
+    "cancel": "Cancel",
+    "noData": "No Data",
+    "noRecords": "There are no records to download.",
+    "error": "Error",
+    "loadError": "Failed to load expense report data",
+    "downloadError": "Failed to download",
+    "successMessage": "File successfully created. You can now share it.",
+    "summary": {
+      "totalClaimed": "Total Claimed Amount",
+      "approved": "Approved",
+      "pending": "Pending",
+      "rejected": "Rejected"
+    },
+    "list": {
+      "reports": "Reports",
+      "records": "records",
+      "noReports": "No reports found",
+      "tryDifferent": "Try selecting a different date or filter",
+      "approvedBy": "Approved by",
+      "rejectedBy": "Rejected by",
+      "rejectionReason": "Rejection Reason",
+      "description": "Description",
+      "attachments": "Attachments",
+      "receipt": "Receipt",
+      "view": "View",
+      "hidden": "Hidden",
+      "noReceipt": "No receipt attached"
+    },
+    "charts": {
+      "amountTrend": "Amount Trend",
+      "dailyExpense": "Daily expense value",
+      "swipeMore": "Swipe to see more →",
+      "tapDots": "Tap dots",
+      "tapBars": "Tap bars",
+      "statusDistribution": "Status Distribution",
+      "dailyCount": "Daily count of claims",
+      "breakdown": "Breakdown",
+      "categoryBreakdown": "Category Breakdown",
+      "spendingByType": "Spending by type"
+    }
+  },
+  "reportAnIssue": {
+    "title": "Report an Issue",
+    "subtitle": "Help us improve by reporting any issues you encounter",
+    "viewPreviousReports": "View Reports",
+    "issueType": "Issue Type",
+    "issueTypes": {
+      "appRelated": "App Related",
+      "salesAgent": "Sales Agent Problem",
+      "customerRelated": "Customer Related",
+      "other": "Other"
+    },
+    "subject": "Subject",
+    "subjectPlaceholder": "Brief description of the issue",
+    "description": "Description",
+    "descriptionPlaceholder": "Please provide detailed information about the issue...",
+    "charCount": "/1000 characters",
+    "attachImages": "Attach Images (Optional)",
+    "addImages": "Add Images",
+    "submitReport": "Submit Report",
+    "infoText": "Your feedback helps us improve the app. We typically respond within 24-48 hours.",
+    "uploadImage": "Upload Image",
+    "chooseOption": "Choose an option to add an image",
+    "errors": {
+      "selectIssueType": "Please select an issue type",
+      "enterSubject": "Please enter a subject",
+      "enterDescription": "Please enter a description",
+      "submitFailed": "Failed to submit issue. Please try again."
+    },
+    "success": {
+      "title": "Success",
+      "message": "Your issue has been reported successfully. We will get back to you soon."
+    },
+    "permission": {
+      "title": "Permission Required",
+      "message": "Camera access is required to take a photo."
+    }
+  },
+  "previousReports": {
+    "title": "Previous Reports",
+    "subtitle": "You have {{count}} report(s)",
+    "noReports": "No Reports",
+    "noReportsSubtext": "You haven't submitted any reports yet. Start by reporting an issue!",
+    "pending": "Pending",
+    "reviewed": "Reviewed",
+    "submittedOn": "Submitted",
+    "reviewedOn": "Reviewed on",
+    "delete": "Delete"
+  },
+  "permissionModal": {
+    "defaultTitle": "Permission Required",
+    "defaultMessage": "Please choose an option to continue",
+    "chooseOption": "Choose an option",
+    "useCamera": "Use Camera",
+    "chooseFromGallery": "Choose from Gallery",
+    "cancel": "Cancel"
+  },
+  "privacyPolicy": {
+    "introduction": "Welcome to Vaata, a sales agent management application. This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you use our mobile application. Please read this privacy policy carefully. By using Vaata, you consent to the data practices described in this policy.",
+    "section1": {
+      "title": "1. Types of Data We Collect",
+      "subSection1": {
+        "title": "1.1 Personal Information",
+        "description": "We collect personal information that you provide to us, including:",
+        "bullet1": "Name, email address, and mobile number",
+        "bullet2": "Date of birth",
+        "bullet3": "Address, city, state, country, and PIN code",
+        "bullet4": "Emergency contact information"
+      },
+      "subSection2": {
+        "title": "1.2 Financial Information",
+        "description": "For payroll and payment processing purposes, we may collect:",
+        "bullet1": "Bank account details (bank name, account number, IFSC code, account holder name)",
+        "bullet2": "PAN card number",
+        "bullet3": "Aadhar number",
+        "bullet4": "Driving license number"
+      },
+      "subSection3": {
+        "title": "1.3 Authentication Data",
+        "description": "To secure your account, we collect:",
+        "bullet1": "Password (stored in encrypted format)",
+        "bullet2": "Biometric data (fingerprint recognition) - stored locally on your device",
+        "bullet3": "Two-factor authentication codes",
+        "bullet4": "Device ID for device-based authentication"
+      },
+      "subSection4": {
+        "title": "1.4 Location Data",
+        "description": "When you use route planning and delivery plan features, we may collect:",
+        "bullet1": "Live location tracking to monitor your real-time position during work hours",
+        "bullet2": "GPS coordinates for shop visits and route mapping",
+        "bullet3": "Check-in and check-out locations",
+        "bullet4": "Travel routes and distances",
+        "bullet5": "Continuous location updates to track your movement and ensure field activity compliance"
+      },
+      "subSection5": {
+        "title": "1.5 Business and Operational Data",
+        "description": "As part of your sales agent activities, we collect:",
+        "bullet1": "Attendance records (check-in/check-out times)",
+        "bullet2": "Expense claims and receipt images",
+        "bullet3": "Stock management data",
+        "bullet4": "Orders and sales transactions",
+        "bullet5": "Leads generation information",
+        "bullet6": "Payment collection records",
+        "bullet7": "Marketing collateral requests",
+        "bullet8": "Sales targets and performance metrics",
+        "bullet9": "Leave applications and holiday records"
+      },
+      "subSection6": {
+        "title": "1.6 Media and Files",
+        "description": "We may collect images and files you upload, including:",
+        "bullet1": "Expense receipt photographs",
+        "bullet2": "Product images",
+        "bullet3": "Issue report images"
+      },
+      "subSection7": {
+        "title": "1.7 Device Information",
+        "description": "We automatically collect certain device information:",
+        "bullet1": "Unique device identifier",
+        "bullet2": "Device model and operating system",
+        "bullet3": "App usage data"
+      }
+    },
+    "section2": {
+      "title": "2. How We Use Your Data",
+      "description": "We use the collected information for the following purposes:",
+      "bullet1": "To authenticate your identity and secure your account",
+      "bullet2": "To manage your employee profile and role-based access",
+      "bullet3": "To process expense claims and reimbursements",
+      "bullet4": "To track attendance and manage leave requests",
+      "bullet5": "To facilitate order processing and sales management",
+      "bullet6": "To manage stock inventory and marketing collaterals",
+      "bullet7": "To generate leads and track payment collections",
+      "bullet8": "To plan daily routes and optimize shop visits",
+      "bullet9": "To track your live location during work hours for field activity monitoring and compliance",
+      "bullet10": "To monitor sales targets and performance analytics",
+      "bullet11": "To process payroll and financial transactions",
+      "bullet12": "To provide customer support and handle issue reports",
+      "bullet13": "To send notifications and important updates",
+      "bullet14": "To comply with legal obligations and company policies",
+      "bullet15": "To prevent fraud and ensure app security"
+    },
+    "section3": {
+      "title": "3. Data Storage and Security",
+      "subSection1": {
+        "title": "3.1 Local Storage",
+        "description": "Some data is stored locally on your device using secure storage mechanisms, including authentication tokens, user preferences, and cached data for offline functionality."
+      },
+      "subSection2": {
+        "title": "3.2 Server Storage",
+        "description": "Your data is stored on secure servers with appropriate technical and organizational measures to protect against unauthorized access, alteration, disclosure, or destruction."
+      },
+      "subSection3": {
+        "title": "3.3 Security Measures",
+        "description": "We implement various security measures including:",
+        "bullet1": "Encryption of sensitive data in transit and at rest",
+        "bullet2": "Device-based authentication using unique device IDs",
+        "bullet3": "Biometric authentication (optional, stored locally)",
+        "bullet4": "Two-factor authentication (optional)",
+        "bullet5": "Regular security audits and updates"
+      }
+    },
+    "section4": {
+      "title": "4. Disclosure of Your Personal Data",
+      "description": "We may share your information in the following circumstances:",
+      "subSection1": {
+        "title": "4.1 With Your Employer",
+        "description": "As a sales agent management app, your data is shared with your employer or the organization that has provided you access to Vaata. This includes attendance records, sales performance, expense claims, and other operational data necessary for business management."
+      },
+      "subSection2": {
+        "title": "4.2 Service Providers",
+        "description": "We may share data with third-party service providers who assist us in operating the app, conducting business, or serving users, such as cloud storage providers, analytics services, and payment processors. These providers are contractually obligated to protect your data."
+      },
+      "subSection3": {
+        "title": "4.3 Legal Requirements",
+        "description": "We may disclose your information if required by law, court order, or government regulation, or to protect our rights, property, or safety, or that of our users or others."
+      },
+      "subSection4": {
+        "title": "4.4 Business Transfers",
+        "description": "In the event of a merger, acquisition, or sale of assets, your data may be transferred as part of the transaction, subject to the same privacy protections."
+      }
+    },
+    "section5": {
+      "title": "5. Your Rights and Choices",
+      "description": "You have the following rights regarding your personal data:",
+      "bullet1": "Access: You can access and review your personal information through the app's profile section",
+      "bullet2": "Correction: You can update your profile information directly in the app",
+      "bullet3": "Deletion: You may request deletion of your account by contacting your employer or our support team",
+      "bullet4": "Biometric Settings: You can enable or disable biometric authentication in the Security settings",
+      "bullet5": "Two-Factor Authentication: You can enable or disable 2FA in the Security settings",
+      "bullet6": "Location Services: You can control location permissions through your device settings. Note that disabling location services may impact certain app features and your employer's ability to track field activities",
+      "bullet7": "Camera and Storage: You can manage these permissions through your device settings"
+    },
+    "section6": {
+      "title": "6. Data Retention",
+      "description": "We retain your personal data for as long as necessary to fulfill the purposes outlined in this policy, comply with legal obligations, resolve disputes, and enforce our agreements. Business and operational data (such as sales records, expenses, and attendance) may be retained for longer periods as required by business needs and legal requirements."
+    },
+    "section7": {
+      "title": "7. Children's Privacy",
+      "description": "Vaata is designed for use by sales agents and employees in a business context. We do not knowingly collect personal information from children under the age of 18. If you believe we have collected information from a child, please contact us immediately."
+    },
+    "section8": {
+      "title": "8. Changes to This Privacy Policy",
+      "description": "We may update this Privacy Policy from time to time. We will notify you of any changes by posting the new Privacy Policy in the app and updating the \"Last Updated\" date. You are advised to review this Privacy Policy periodically for any changes."
+    },
+    "section9": {
+      "title": "9. Contact Us",
+      "description": "If you have any questions, concerns, or requests regarding this Privacy Policy or our data practices, please contact us through:",
+      "bullet1": "The \"Report an Issue\" feature in the app",
+      "bullet2": "Your employer or organization's administrator",
+      "bullet3": "Our support team through the Help Center in the app"
+    },
+    "lastUpdated": "Last Updated:"
+  },
+  "helpCenter": {
+    "title": "Help Center",
+    "faq": "FAQ",
+    "contactUs": "Contact us",
+    "categories": {
+      "general": "General",
+      "account": "Account",
+      "orders": "Orders",
+      "stock": "Stock"
+    },
+    "faqData": {
+      "general": [
+        {
+          "question": "What is VAATA Sales Agent App?",
+          "answer": "VAATA is a comprehensive sales agent ERP application designed to help sales agents manage their daily activities including orders, shop visits, stock management, expense claims, attendance tracking, and sales targets. It streamlines field sales operations and provides real-time insights into your performance."
+        },
+        {
+          "question": "How do I navigate the app?",
+          "answer": "The app has a bottom navigation bar with Home, Reports, and Profile tabs. From the Home screen, you can access Orders, Forms, Expense Claims, Stock Management, Attendance, and Sales Target. Use the menu icon in the header to access additional features like Delivery Plan, Help Center, and Settings."
+        },
+        {
+          "question": "What features are available in VAATA?",
+          "answer": "VAATA includes Order Management, Delivery Plan for shop visits, Stock on Hand tracking, Expense Claims, Attendance & Leave management, Payment Collections, Leads Generation, Marketing Collaterals, Product Catalog, Sales Target tracking, and Performance Reports."
+        },
+        {
+          "question": "How do I check my sales performance?",
+          "answer": "You can view your sales performance by navigating to the Reports tab or accessing the Sales Target section from the Home screen. The app provides detailed analytics on your sales achievements, targets, and performance metrics."
+        },
+        {
+          "question": "Can I use the app offline?",
+          "answer": "No, the app requires an active internet connection to function. Without internet connectivity, you will not be able to perform any actions in the app. All features including viewing data, creating orders, managing stock, submitting expense claims, and updating attendance require an active network connection. The app will notify you if you are offline and prevent you from proceeding until connectivity is restored."
+        }
+      ],
+      "account": [
+        {
+          "question": "How do I log in to my account?",
+          "answer": "Enter your employee ID and password on the login screen. If you have enabled two-factor authentication, you will need to enter the OTP sent to your registered email or phone number after entering your credentials."
+        },
+        {
+          "question": "I forgot my password. How do I reset it?",
+          "answer": "On the login screen, tap \"Forgot Password\" and enter your registered email or employee ID. You will receive an OTP to verify your identity. After verification, you can create a new password."
+        },
+        {
+          "question": "How do I update my profile information?",
+          "answer": "Go to Profile tab, then select \"Edit Profile\". You can update your personal information, contact details, and profile picture. Changes will be saved and synced with your account."
+        },
+        {
+          "question": "How do I enable two-factor authentication?",
+          "answer": "Navigate to Profile > Security Settings. Toggle on the Two-Factor Authentication option. You will need to verify your email or phone number to complete the setup."
+        },
+        {
+          "question": "How do I change my password?",
+          "answer": "Go to Profile > Security Settings > Change Password. Enter your current password and then your new password. Make sure your new password meets the security requirements."
+        }
+      ],
+      "orders": [
+        {
+          "question": "How do I create a new order?",
+          "answer": "Navigate to the Orders section from the Home screen. Tap the \"+\" or \"Create Order\" button. Select products from the catalog, enter quantities, add customer details, and submit the order. You can also create orders during shop visits from the Delivery Plan."
+        },
+        {
+          "question": "How do I view my order history?",
+          "answer": "Go to the Orders section from the Home screen. You can filter orders by date, status (Pending, Completed, Cancelled), or search by customer name or order ID. Tap on any order to view detailed information."
+        },
+        {
+          "question": "Can I edit or cancel an order?",
+          "answer": "You can edit or cancel orders that are still in \"Pending\" status. Once an order is marked as \"Completed\" or \"Confirmed\", you may need to contact your supervisor or support team for modifications."
+        },
+        {
+          "question": "How do I track order status?",
+          "answer": "In the Orders section, each order displays its current status. You can see if an order is Pending, In Progress, Completed, or Cancelled. Tap on an order to view detailed status information and timeline."
+        },
+        {
+          "question": "What payment methods can I accept?",
+          "answer": "You can accept various payment methods including Cash, Card, UPI, Bank Transfer, and Cheque. Select the payment method when creating or updating an order. Payment details can be recorded in the Payment Collections section."
+        }
+      ],
+      "stock": [
+        {
+          "question": "How do I check my stock on hand?",
+          "answer": "Go to Home > Stock On Hand. You will see a list of all products with their current available quantities. You can search for specific products or filter by category."
+        },
+        {
+          "question": "How do I add stock to my inventory?",
+          "answer": "Navigate to Stock On Hand section and tap \"Add Stock\". Select the product, enter the quantity received, add any notes, and submit. The stock will be updated in your inventory."
+        },
+        {
+          "question": "How do I update stock after a sale?",
+          "answer": "When you create an order, the stock is automatically deducted. You can also manually update stock by going to Stock On Hand, selecting the product, and adjusting the quantity. Make sure to add a note explaining the reason for the update."
+        },
+        {
+          "question": "What should I do if stock levels are low?",
+          "answer": "If a product's stock is running low, you can request additional stock through the app. Navigate to Stock On Hand, find the product, and use the \"Request Stock\" option. Your request will be sent to the inventory management team."
+        },
+        {
+          "question": "Can I view stock history?",
+          "answer": "Yes, you can view stock transaction history by selecting a product in the Stock On Hand section. This shows all additions, deductions, and adjustments made to that product's inventory."
+        }
+      ]
+    },
+    "contactOptions": {
+      "supportTeam": "Support Team",
+      "whatsappSupport": "WhatsApp Support",
+      "emailSupport": "Email Support",
+      "callSupport": "Call Support",
+      "reportAnIssue": "Report an Issue"
+    }
+  },
+  "ProductCatalog": {
+    "title": "Product Catalog"
+  },
+  "leadsGeneration": {
+    "title": "Leads Generation"
+  },
+  "customerManagement": {
+    "title": "Customer Management"
+  },
+  "notifications": {
+    "title": "Notifications"
+  },
+  "activities": {
+    "title": "Recent History",
+    "seeAll": "See All",
+    "loading": "Loading activities...",
+    "noActivities": "No activities yet",
+    "noActivitiesSub": "Your recent activities will appear here",
+    "unableToLoad": "Unable to load activities",
+    "errorLoading": "Error Loading Activities",
+    "retry": "Retry",
+    "refreshing": "Refreshing...",
+    "justNow": "Just now",
+    "types": {
+      "order_created": "New Order Made!",
+      "order_updated": "Order Updated",
+      "expense_created": "Expense Claim Created",
+      "expense_updated": "Expense Claim Updated",
+      "expense_deleted": "Expense Claim Deleted",
+      "stock_created": "Stock Added",
+      "stock_updated": "Stock Updated",
+      "stock_deleted": "Stock Deleted",
+      "stock_request_created": "Stock Request Created",
+      "attendance_marked": "Attendance Marked",
+      "attendance_check_in": "Attendance Check-In",
+      "attendance_check_out": "Attendance Check-Out",
+      "leave_created": "Leave Request Created",
+      "leave_updated": "Leave Request Updated",
+      "customer_created": "New Customer Added",
+      "customer_updated": "Customer Updated",
+      "shop_visit": "Shop Visit Recorded",
+      "lead_created": "New Lead Created",
+      "issue_reported": "Issue Reported",
+      "profile_updated": "Profile Updated",
+      "delivery_plan_created": "Delivery Plan Created",
+      "collateral_requested": "Collateral Requested",
+      "profile_delete": "Profile Deleted",
+      "profile_update": "Profile Updated"
+    },
+    "subtitles": {
+      "order_created": "You have created a new order {{order_no}} for {{customer_name}}",
+      "order_updated": "You have updated order {{order_no}}",
+      "expense_created": "You have created an expense claim of  ₹{{amount}} {{description}}",
+      "expense_updated": "You have updated expense claim #{{expense_id}}",
+      "expense_deleted": "You have deleted expense claim #{{expense_id}}",
+      "stock_created": "You have added {{quantity}} units of {{product_name}} to stock",
+      "stock_request_created": "You have created a stock request for {{item_count}} items",
+      "stock_updated": "You have updated stock for {{product_name}}",
+      "stock_deleted": "You have deleted stock request #{{stock_id}}",
+      "attendance_marked": "You have marked attendance - Check-in: {{check_in}}",
+      "attendance_check_in": "You have checked in at {{check_in}}",
+      "attendance_check_out": "You have checked out at {{check_out}}",
+      "attendance_marked_out": "You have marked attendance - Check-in: {{check_in}}, Check-out: {{check_out}}",
+      "leave_created": "You have created a {{leave_type}} leave request from {{start_date}} to {{end_date}}",
+      "customer_created": "You have added a new customer: {{customer_name}}",
+      "customer_updated": "You have updated customer: {{customer_name}}",
+      "shop_visit": "You have visited shop: {{shop_name}}",
+      "lead_created": "You have created a new lead: {{lead_name}}",
+      "issue_reported": "You have reported an issue: {{issue_title}}",
+      "profile_updated": "You have updated your profile information",
+      "delivery_plan_created": "You have created a delivery plan for {{date}}",
+      "collateral_requested": "You have requested marketing collateral: {{collateral_name}}",
+      "profile_delete": "You have deleted your profile",
+      "profile_update": "You have updated your profile information"
+    }
+  },
+  "internetCheck": {
+    "checking": "Checking connection...",
+    "oops": "Oops!",
+    "noConnection": "No Internet Connection",
+    "message": "We're having trouble connecting to the internet. Please check your network settings and try again.",
+    "subMessage": "We'll automatically reconnect once your connection is restored",
+    "waiting": "Waiting for connection...",
+    "exitApp": "Exit App"
+  },
+  "attendancePopup": {
+    "actionRequired": "Action Required",
+    "pleaseSelect": "Please select an attendance option",
+    "checking": "Checking...",
+    "todayHoliday": "Today is a Company Holiday!",
+    "enjoyOff": "Enjoy your day off!",
+    "noAttendance": "No attendance required.",
+    "goToHome": "Go to Home",
+    "markAttendance": "Mark Your Attendance",
+    "selectStatus": "Please select your status for today",
+    "checkIn": "Check-in",
+    "markPresent": "Mark present for today",
+    "onLeave": "On Leave",
+    "verifyLeave": "Verify leave status",
+    "pleaseWait": "Please Wait...",
+    "fetchingLocation": "Fetching current location...",
+    "permissionRequired": "Permission Required",
+    "cameraPermission": "Camera permission is needed to mark attendance with a selfie.",
+    "cameraError": "Camera Error",
+    "captureFailed": "Failed to capture photo. Please try again.",
+    "checkInSuccess": "Check-in Successful!",
+    "attendanceMarked": "Your attendance has been marked for today",
+    "checkInFailed": "Check-in Failed",
+    "unableToMark": "Unable to mark attendance. Please try again",
+    "approvedLeave": "On Approved Leave",
+    "leaveConfirmed": "Your leave is confirmed. Enjoy your day off!",
+    "pendingApproval": "Pending Approval",
+    "leavePending": "Your leave application is pending. Contact admin for updates.",
+    "leaveRejected": "Leave Request Rejected",
+    "checkInRequired": "Please check in for today or contact your manager",
+    "noLeaveFound": "No Leave Found",
+    "noActiveLeave": "No active leave found. Please Check-in to proceed.",
+    "noLeaveHistory": "No leave history found. Please Check-in to proceed.",
+    "connectionError": "Connection Error",
+    "cannotReachServer": "Cannot reach server. Please check your internet connection",
+    "ok": "OK",
+    "companyHoliday": "Company Holiday",
+    "sundayHoliday": "Sunday Holiday",
+    "userIdMissing": "User ID missing. Please login again.",
+    "fullDayLeaveMsg": "Your leave is approved. Please click on the On Leave button.",
+    "halfDayCheckInMsg": "Check-in for the half-day",
+    "halfDayApprovedMsg": "Your half day is approved for the {{whichHalf}}",
+    "first": "First Half",
+    "second": "Second Half"
+  },
+  "forms": {
+    "title": "Forms & Modules",
+    "subtitle": "Select a form to register data or track progress",
+    "cards": {
+      "paymentCollections": {
+        "title": "Payment Collections",
+        "description": "Record and manage payment collections efficiently"
+      },
+      "leadsGeneration": {
+        "title": "Leads Generation",
+        "description": "Create and track new leads for the pipeline"
+      },
+      "marketingCollaterals": {
+        "title": "Marketing Collaterals",
+        "description": "Request and track marketing material status"
+      },
+      "customerRegistration": {
+        "title": "Customer Registration",
+        "description": "Register and manage new and existing customers",
+        "totalShops": "Total Shops"
+      },
+      "demoProductHandover": {
+        "title": "Demo Product Handover",
+        "description": "Record demo products given to shops and customers"
+      }
+    },
+    "quickActions": {
+      "title": "Quick Actions",
+      "attendance": "Attendance",
+      "expense": "Expense",
+      "stock": "Stock"
+    }
+  },
+  "trackPerformanceScreen": {
+    "title": "Track Performance",
+    "subtitle": "Monitor your performance metrics and track your progress",
+    "periods": {
+      "week": "Week",
+      "month": "Month",
+      "quarter": "Quarter",
+      "year": "Year"
+    },
+    "labels": {
+      "Attendance": "Attendance",
+      "Shop Visits": "Shop Visits",
+      "Lead Generation": "Lead Generation",
+      "Customer Acquisition": "Customer Acquisition",
+      "Total Orders": "Total Orders",
+      "Market Evaluation": "Market Evaluation",
+      "Satisfaction": "Satisfaction"
+    },
+    "overallScore": "Overall Score",
+    "overallScoreDesc": "Your overall performance score based on all metrics",
+    "performanceTrend": "Performance Trend",
+    "insights": "Insights",
+    "recentActivities": "Recent Activities",
+    "noMetrics": "No specific metrics available for this period.",
+    "noData": "No Data",
+    "today": "Today",
+    "yesterday": "Yesterday",
+    "date": "Date",
+    "score": "Score",
+    "clickForDetails": "Tap on points to see details"
+  },
+  "leads": {
+    "seeLeads": "See Leads",
+    "createLead": "Create Lead",
+    "detail": {
+      "noData": "No lead data available",
+      "call": "Call",
+      "email": "Email",
+      "contactInfo": "Contact Information",
+      "phone": "Phone Number",
+      "emailAddr": "Email Address",
+      "shopName": "Shop/Company Name",
+      "gst": "GST Number",
+      "leadDetails": "Lead Details",
+      "source": "Source",
+      "industry": "Industry",
+      "followUp": "Follow Up",
+      "nextFollowUp": "Next Follow Up",
+      "status": "Status",
+      "additionalInfo": "Additional Information",
+      "address": "Address",
+      "notes": "Notes",
+      "timeline": "Timeline",
+      "createdDate": "Created Date",
+      "createdTime": "Created Time",
+      "na": "N/A"
+    },
+    "list": {
+      "totalLeads": "Total Leads",
+      "searchPlaceholder": "Search Name, Phone, Company...",
+      "failedToLoad": "Failed to load leads. Please try again.",
+      "retry": "Retry",
+      "noLeadsFound": "No leads found",
+      "date": "Date",
+      "sort": "Sort",
+      "sortBy": "Sort By",
+      "order": "Order",
+      "ascending": "Ascending",
+      "descending": "Descending",
+      "done": "Done",
+      "sortName": "Name",
+      "sortDate": "Date",
+      "today": "Today",
+      "yesterday": "Yesterday",
+      "thisMonth": "This Month",
+      "allDates": "All Dates"
+    },
+    "add": {
+      "createLead": "Create Lead",
+      "addInDeliveryPlan": "Add in Delivery Plan",
+      "successTitle": "Success",
+      "successMessage": "Lead created successfully!",
+      "errorTitle": "Error",
+      "validationError": "Please fill Lead Name and Phone Number",
+      "createError": "Failed to create lead. Please try again.",
+      "deliveryPlanSuccess": "Lead created and added to Delivery Plan!",
+      "deliveryPlanFail": "Lead created but failed to update Delivery Plan.",
+      "deliveryPlanNotAssigned": "Lead created but NOT added (No Delivery Plan assigned yet)."
+    },
+    "status": {
+      "all": "All",
+      "new": "New",
+      "contacted": "Contacted",
+      "converted": "Converted",
+      "lost": "Lost"
+    },
+    "form": {
+      "leadInfo": "Lead Information",
+      "leadName": "Lead Name",
+      "enterLeadName": "Enter lead name",
+      "shopName": "Shop Name",
+      "enterShopName": "Enter shop name",
+      "industryType": "Industry Type",
+      "industryPlaceholder": "e.g. Retail, Manufacturing",
+      "email": "Email",
+      "emailPlaceholder": "email@example.com",
+      "phone": "Phone",
+      "phonePlaceholder": "+91 1234567890",
+      "leadSource": "Lead Source",
+      "statusPriority": "Status & Priority",
+      "status": "Status",
+      "priority": "Priority",
+      "additionalDetails": "Additional Details",
+      "address": "Address",
+      "enterAddress": "Enter address",
+      "city": "City",
+      "state": "State",
+      "postalCode": "Postal Code",
+      "postalCodePlaceholder": "e.g. 110001",
+      "country": "Country",
+      "nextFollowUpDate": "Next Follow-up Date",
+      "selectDate": "Select Date",
+      "notes": "Notes",
+      "notesPlaceholder": "Add any additional notes about the lead"
+    },
+    "source": {
+      "website": "Website",
+      "referral": "Referral",
+      "socialMedia": "Social Media",
+      "coldCall": "Cold Call",
+      "event": "Event",
+      "other": "Other"
+    },
+    "priority": {
+      "low": "Low",
+      "high": "High"
+    }
+  },
+  "productScreens": {
+    "cart": {
+      "title": "Cart Items",
+      "screenTitle": "Cart",
+      "emptyTitle": "Your cart is empty",
+      "browseProducts": "Browse Products",
+      "clear": "Clear",
+      "clearCartTitle": "Clear Cart",
+      "clearCartMessage": "Are you sure you want to remove all items from cart?",
+      "cancel": "Cancel",
+      "code": "Code:",
+      "availableOffers": "Available Offers",
+      "offers": "Offers",
+      "remove": "Remove",
+      "appliedOffer": "Applied Offer",
+      "discount": "Discount:",
+      "viewOffers": "View {{count}} Offers",
+      "noOffers": "No Offers Available",
+      "coupons": "Coupons",
+      "appliedCoupon": "Applied Coupon",
+      "enterCoupon": "Enter coupon code",
+      "applyCoupon": "Apply Coupon",
+      "viewCoupons": "View {{count}} Available Coupons",
+      "priceSummary": "Price Summary",
+      "subtotal": "Subtotal",
+      "offerDiscount": "Offer Discount",
+      "couponDiscount": "Coupon Discount",
+      "finalTotal": "Final Total",
+      "availableCoupons": "Available Coupons",
+      "noCoupons": "No coupons available",
+      "minOrder": "Min order:",
+      "off": "OFF",
+      "errors": {
+        "enterCoupon": "Please enter a coupon code",
+        "invalidCoupon": "Invalid or inapplicable coupon code",
+        "applyFailed": "Failed to apply coupon. Please try again."
+      },
+      "success": {
+        "couponApplied": "Coupon applied successfully!",
+        "offerRemoved": "Offer removed",
+        "couponRemoved": "Coupon removed"
+      }
+    },
+    "catalog": {
+      "all": "All",
+      "loading": "Loading products...",
+      "errorTitle": "Error Loading Products",
+      "errorSubtitle": "Failed to load products",
+      "retry": "Retry",
+      "noProducts": "No products found",
+      "searchPlaceholder": "Search products...",
+      "adjustFilters": "Try adjusting your search or filters",
+      "noProductsAvailable": "No products available at the moment"
+    },
+    "detail": {
+      "title": "Product Details",
+      "stock": "Stock",
+      "noData": "No product data available",
+      "unnamed": "Unnamed Product",
+      "outOfStock": "Out of Stock",
+      "lowStock": "Low Stock",
+      "inStock": "In Stock",
+      "addedToCart": "Product added to cart!",
+      "continueShopping": "Continue Shopping",
+      "viewCart": "View Cart",
+      "stockError": "Only {{count}} units available in stock.",
+      "sku": "SKU:",
+      "productInfo": "Product Information",
+      "category": "Category",
+      "brand": "Brand",
+      "productCode": "Product Code",
+      "stockInfo": "Stock Information",
+      "stockStatus": "Stock Status",
+      "availableQty": "Available Quantity",
+      "units": "units",
+      "pricingInfo": "Pricing Information",
+      "sellingPrice": "Selling Price",
+      "originalPrice": "Original Price",
+      "discount": "Discount",
+      "description": "Description",
+      "addToCart": "Add to Cart"
+    }
+  },
+  "demoHandover": {
+    "title": "Demo Product Handover",
+    "history": "History",
+    "newHandover": "New Handover",
+    "totalHandovers": "Total Handovers",
+    "totalProducts": "Total Products",
+    "searchPlaceholder": "Search Shop, Owner or Mobile...",
+    "range": "Range",
+    "sort": "Sort",
+    "dateFilter": "Date",
+    "shopDetails": "Shop Details",
+    "shopName": "Shop Name",
+    "shopNamePlaceholder": "e.g. Balaji Electronics",
+    "ownerName": "Owner Name",
+    "ownerNamePlaceholder": "e.g. Rajesh Kumar",
+    "mobileNumber": "Mobile Number",
+    "mobilePlaceholder": "e.g. 9876543210",
+    "address": "Address",
+    "addressPlaceholder": "Enter complete shop address with landmark...",
+    "handoverDate": "Handover Date",
+    "addProducts": "Add Products",
+    "notes": "Notes (Optional)",
+    "notesPlaceholder": "Add any special instructions or remarks...",
+    "submit": "Submit Handover",
+    "startNew": "Start New Handover",
+    "noHistory": "No handover history found",
+    "noResults": "No results match your search",
+    "incomplete": "Incomplete Form",
+    "incompleteMsg": "Please fill all required fields and add at least one product",
+    "success": "Success",
+    "successMsg": "Demo handover recorded successfully",
+    "failed": "Submission Failed",
+    "failedMsg": "Failed to submit handover",
+    "sortBy": "Sort By",
+    "order": "Order",
+    "productsOverview": "Products Overview",
+    "sortOptions": {
+      "date": "Date",
+      "shop": "Shop Name",
+      "owner": "Owner Name",
+      "asc": "Ascending",
+      "desc": "Descending",
+      "apply": "Apply & Done"
+    }
+  },
+  "customerRegistration": {
+    "title": "Customer Registration",
+    "seeCustomers": "See Customers",
+    "createCustomer": "Create Customer",
+    "updateCustomer": "Update Customer",
+    "totalCustomers": "Total Customers",
+    "date": "Date",
+    "sort": "Sort",
+    "all": "All",
+    "verified": "Verified",
+    "pending": "Pending",
+    "searchPlaceholder": "Search customers...",
+    "sortCustomers": "Sort Customers",
+    "sortBy": "Sort By",
+    "name": "Name",
+    "order": "Order",
+    "ascending": "Ascending",
+    "descending": "Descending",
+    "done": "Done",
+    "shopDetails": "Shop Details",
+    "shopName": "Shop Name *",
+    "enterShopName": "Enter shop name",
+    "personalDetails": "Personal Details",
+    "enterName": "Enter full name",
+    "email": "Email Address *",
+    "emailPlaceholder": "Enter email address",
+    "phone": "Phone Number *",
+    "phonePlaceholder": "Enter phone number",
+    "state": "State",
+    "searchState": "Search state...",
+    "city": "City",
+    "address": "Address",
+    "enterAddress": "Enter detailed address",
+    "documents": "Documents",
+    "aadhaar": "Aadhaar Number",
+    "enterAadhaar": "Enter Aadhaar",
+    "pan": "PAN Card",
+    "enterPan": "Enter PAN",
+    "gstin": "GSTIN",
+    "enterGstin": "Enter GST",
+    "alternatePhone": "Alternate Phone",
+    "postalCode": "Postal Code",
+    "enterPostalCode": "Enter postal code",
+    "bankDetails": "Bank Details",
+    "addShop": "Add Shop",
+    "submit": "Submit Registration",
+    "update": "Update Customer",
+    "saveChanges": "Save Changes",
+    "success": "Success",
+    "successMsg": "Customer registered successfully",
+    "updateSuccessMsg": "Customer updated successfully",
+    "error": "Error",
+    "errorMsg": "Failed to register customer",
+    "validationError": "Please fill customer name, email and phone number",
+    "empty": "No customers found",
+    "retry": "Retry",
+    "today": "Today",
+    "yesterday": "Yesterday",
+    "thisMonth": "This Month",
+    "fetchError": "Failed to load customers",
+    "getLocation": "Get Location",
+    "locationSuccess": "Location Retrieved",
+    "locationSuccessMsg": "Address fields have been auto-filled.",
+    "locationError": "Location Error",
+    "locationErrorMsg": "Failed to get current location.",
+    "country": "Country"
+  },
+  "marketingCollaterals": {
+    "title": "Marketing Collaterals",
+    "seeCollaterals": "See Collaterals",
+    "createRequest": "Create Request",
+    "totalRequests": "Total Requests",
+    "approved": "Approved",
+    "pending": "Pending",
+    "rejected": "Rejected",
+    "searchPlaceholder": "Search...",
+    "date": "Date",
+    "sort": "Sort",
+    "filter": "Filter",
+    "sortRequests": "Sort Requests",
+    "sortBy": "Sort By",
+    "order": "Order",
+    "ascending": "Ascending",
+    "descending": "Descending",
+    "done": "Done",
+    "collateralCode": "Collateral Code",
+    "description": "Description",
+    "quantity": "Quantity",
+    "status": "Status",
+    "requestedDate": "Requested Date",
+    "approvedBy": "Approved By",
+    "approvedDate": "Approved Date",
+    "rejectionReason": "Rejection Reason",
+    "noCollaterals": "No collaterals found",
+    "retry": "Retry",
+    "today": "Today",
+    "yesterday": "Yesterday",
+    "thisMonth": "This Month",
+    "all": "All",
+    "items": "Items",
+    "viewDetails": "View Details",
+    "failedToLoad": "Failed to load collaterals. Please try again.",
+    "collateralDetails": "Collateral Details",
+    "requestDate": "Request Date",
+    "selectCollaterals": "Select Collaterals",
+    "descriptionOptional": "Description (Optional)",
+    "descriptionPlaceholder": "Enter a description for the collateral request...",
+    "validationError": "Validation Error",
+    "selectCollateralError": "Please select at least one collateral",
+    "quantityError": "All collaterals must have valid quantities greater than 0",
+    "successMessage": "Collateral request created successfully!",
+    "createError": "Failed to create request. Please try again.",
+    "collateral": "Collateral",
+    "reset": "Reset",
+    "apply": "Apply",
+    "qty": "Qty",
+    "totalQty": "Total Qty",
+    "noDescription": "No description",
+    "rejectionDetails": "Rejection Details",
+    "reason": "Reason",
+    "notProvided": "Not provided",
+    "rejectedBy": "Rejected By",
+    "approvalDetails": "Approval Details"
+  },
+  "customerDetails": {
+    "title": "Customer Details",
+    "failedToFetch": "Failed to fetch customer details",
+    "error": "Error",
+    "call": "Call",
+    "email": "Email",
+    "location": "Location",
+    "share": "Share",
+    "contactInformation": "Contact Information",
+    "phone": "Phone",
+    "alternatePhone": "Alternate Phone",
+    "address": "Address",
+    "kycDocuments": "KYC & Documents",
+    "aadhaarNumber": "Aadhaar Number",
+    "panCard": "PAN Card",
+    "gstin": "GSTIN",
+    "registeredShops": "Registered Shops",
+    "noShops": "No shops registered for this customer.",
+    "editDetails": "Edit Details",
+    "selectNumberToCall": "Select Number to Call",
+    "primaryNumber": "Primary Number",
+    "alternateNumber": "Alternate Number",
+    "cancel": "Cancel",
+    "name": "Name",
+    "code": "Code",
+    "city": "City",
+    "state": "State",
+    "shareMessage": "Customer Details:\nName: {{name}}\nCode: {{code}}\nPhone: {{phone}}\nEmail: {{email}}\nAddress: {{address}}"
+  },
+  "paymentDetails": {
+    "title": "Payment Details",
+    "noPaymentData": "No payment data available",
+    "paymentAmount": "Payment Amount",
+    "paymentInformation": "Payment Information",
+    "paymentMethod": "Payment Method",
+    "cash": "Cash",
+    "paymentId": "Payment ID",
+    "orderId": "Order ID",
+    "collectedBy": "Collected By",
+    "importantDates": "Important Dates",
+    "dueDate": "Due Date",
+    "paymentDate": "Payment Date",
+    "collectedDate": "Collected Date",
+    "createdAt": "Created At",
+    "paymentProof": "Payment Proof",
+    "additionalNotes": "Additional Notes",
+    "notes": "Notes",
+    "statusInformation": "Status Information",
+    "currentStatus": "Current Status"
+  },
+  "paymentCollections": {
+    "title": "Payment Collections",
+    "paymentDetails": "Payment Details",
+    "payments": "Payments",
+    "addPayment": "Add Payment",
+    "all": "All",
+    "pending": "Pending",
+    "approved": "Approved",
+    "rejected": "Rejected",
+    "searchPlaceholder": "Search by customer, invoice, or payment ID",
+    "loading": "Loading payments...",
+    "failedToLoad": "Failed to load payments. Please try again.",
+    "retry": "Retry",
+    "requestId": "Request ID",
+    "paymentRequest": "Payment Request",
+    "rejectedLabel": "Rejected",
+    "summary": {
+      "totalRequests": "Total Requests",
+      "totalAmount": "Total Amount"
+    },
+    "range": "Range",
+    "orderSelection": "Order Selection",
+    "selectOrder": "Select Order",
+    "orderTotal": "Order Total",
+    "customer": "Customer",
+    "amount": "Amount",
+    "card": "Card",
+    "upi": "UPI",
+    "bankTransfer": "Bank Transfer",
+    "notesPlaceholder": "Add any additional notes about the payment",
+    "addPaymentProof": "Add Payment Proof",
+    "uploadProof": "Upload Proof",
+    "takePhoto": "Take Photo",
+    "gallery": "Gallery",
+    "submitRequest": "Submit Payment Request",
+    "orderSearchPlaceholder": "Search by order ID, customer name, or phone",
+    "errAllFields": "Please fill all required fields (Order, Amount, Payment Method)",
+    "errAmount": "Amount must be greater than 0",
+    "successMessage": "Payment request submitted successfully! It will be reviewed by admin.",
+    "failedMessage": "Failed to submit payment request",
+    "orderNo": "Order #",
+    "sort": "Sort",
+    "sortBy": "Sort By",
+    "order": "Order",
+    "sortOptions": {
+      "date": "Payment Date",
+      "amount": "Amount",
+      "customer": "Customer Name",
+      "createdAt": "Created At",
+      "asc": "Ascending",
+      "desc": "Descending",
+      "apply": "Apply & Done"
+    }
+  },
+  "time": {
+    "hoursAgo": "{{count}} hours ago",
+    "dayAgo": "{{count}} day ago",
+    "daysAgo": "{{count}} days ago",
+    "justNow": "Just now"
+  },
+  "salesTargetScreen": {
+    "title": "Sales Target",
+    "selectMonth": "Select Month",
+    "tapToChange": "Tap to change month",
+    "monthlyPlan": "Monthly Plan",
+    "target": "Target",
+    "progress": "Progress",
+    "weekN": "Week {{n}}",
+    "noData": "No data available",
+    "awayFromGoal": "{{count}} away from your goal",
+    "notStarted": "Not started yet",
+    "goalAchieved": "Goal achieved - great job!",
+    "updated": "Updated",
+    "completion": "Completion",
+    "goalVisits": "Goal Visits",
+    "assignedForMonth": "Assigned for this month",
+    "achieved": "Achieved",
+    "complete": "{{percent}}% complete",
+    "remaining": "Remaining",
+    "visitsPerDayNeeded": "visits/day needed",
+    "avgPerDay": "Avg / Day",
+    "visitsLogged": "Visits logged per day",
+    "visits": "Visits",
+    "currentMonth": "Current Month",
+    "targetVisits": "Target Visits",
+    "completedVisits": "Completed Visits",
+    "remainingVisits": "Remaining Visits",
+    "assignedBy": "Assigned by {{name}} on {{date}}",
+    "requiredDaily": "Required Daily",
+    "avgVisitsDay": "Avg Visits/Day",
+    "weeklyProgress": "Weekly Progress",
+    "previousRecords": "Previous Visit Records",
+    "noRecords": "No previous records found",
+    "loading": "Loading visit target...",
+    "failedToLoad": "Failed to load visit target",
+    "retry": "Retry",
+    "status": {
+      "completed": "Completed",
+      "inProgress": "In Progress",
+      "pending": "Pending",
+      "unknown": "Unknown"
+    }
+  },
+  "stockManagement": {
+    "stocksOnHand": "Stocks On Hand",
+    "title": "Stock Management",
+    "stockReturn": "Stock Return",
+    "stockReceive": "Stock Receive",
+    "approved": "Approved",
+    "pending": "Pending",
+    "rejected": "Rejected",
+    "transactions": "Transactions",
+    "searchPlaceholder": "Search stock ID, product...",
+    "range": "Range",
+    "sort": "Sort",
+    "all": "All",
+    "stockList": "Stock List",
+    "addStock": "Add Stock",
+    "noMatches": "No matches",
+    "noRecords": "No records",
+    "startAdding": "Start by adding your first stock",
+    "dateRange": {
+      "title": "Select Date Range",
+      "from": "From: {{date}}",
+      "to": "To: {{date}}",
+      "selectStart": "Select Start",
+      "selectEnd": "Select End",
+      "reset": "Reset",
+      "apply": "Apply"
+    },
+    "sortModal": {
+      "title": "Sort Transactions",
+      "sortBy": "Sort By",
+      "order": "Order",
+      "ascending": "Ascending",
+      "descending": "Descending",
+      "done": "Done",
+      "createdAt": "Created At",
+      "status": "Status",
+      "type": "Type"
+    },
+    "alerts": {
+      "confirmDelete": "Confirm Delete",
+      "deleteMessage": "Are you sure you want to delete this pending request?",
+      "success": "Success",
+      "error": "Error",
+      "deleteSuccess": "Stock request deleted successfully",
+      "deleteFailed": "Failed to delete",
+      "submitSuccess": "Stock request submitted",
+      "submitFailed": "Failed to submit",
+      "updateSuccess": "Stock request updated",
+      "updateFailed": "Failed to update"
+    },
+    "stockCard": {
+      "id": "ID",
+      "total": "Total",
+      "code": "Code",
+      "remarks": "Remarks",
+      "rejectionDetails": "Rejection Details",
+      "approvalDetails": "Approval Details",
+      "reason": "Reason",
+      "rejectedBy": "Rejected By",
+      "approvedBy": "Approved By",
+      "date": "Date",
+      "delete": "Delete",
+      "productDetails": "Product Details",
+      "productName": "Product Name",
+      "productCode": "Product Code",
+      "quantity": "Quantity",
+      "originalPrice": "Original Price",
+      "brand": "Brand",
+      "of": "of"
+    },
+    "addStockScreen": {
+      "stockRequestType": "Stock Request Type",
+      "stockReceiveInfo": "Received products from CRM",
+      "stockReturnInfo": "Returned products to CRM",
+      "products": "Products",
+      "remarks": "Remarks (Optional)",
+      "remarksPlaceholder": "Add any additional notes...",
+      "updateStock": "Update Stock",
+      "submitAll": "Submit All Stocks",
+      "cancel": "Cancel",
+      "validation": {
+        "selectProduct": "Please select at least one product",
+        "validQuantity": "All products must have valid quantities greater than 0",
+        "error": "Validation Error"
+      },
+      "success": {
+        "created": "Stock created successfully!",
+        "updated": "Stock updated successfully!"
+      },
+      "error": {
+        "submit": "Failed to submit stock. Please try again."
+      }
+    }
+  }
+}

@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Secure Payment - Vaata ERP</title>
+  <script src="https://checkout.razorpay.com/v1/checkout.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --primary-color: #4f46e5;
+      --primary-hover: #4338ca;
+      --text-main: #111827;
+      --text-secondary: #6b7280;
+      --bg-gradient: linear-gradient(135deg, #f3f4f6 0%, #e5e7eb 100%);
+      --card-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1),
+        0 10px 10px -5px rgba(0, 0, 0, 0.04);
+      --success-bg: #ecfdf5;
+      --success-text: #065f46;
+      --error-bg: #fef2f2;
+      --error-text: #991b1b;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI",
+        Roboto, sans-serif;
+      background: var(--bg-gradient);
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      color: var(--text-main);
+    }
+
+    .payment-wrapper {
+      width: 100%;
+      max-width: 420px;
+      background: rgba(255, 255, 255, 0.95);
+      backdrop-filter: blur(10px);
+      border-radius: 20px;
+      box-shadow: var(--card-shadow);
+      overflow: hidden;
+      border: 1px solid rgba(255, 255, 255, 0.5);
+    }
+
+    .header {
+      padding: 30px 30px 20px;
+      text-align: center;
+      border-bottom: 1px solid #f3f4f6;
+    }
+
+    .logo {
+      height: 48px;
+      margin-bottom: 16px;
+      object-fit: contain;
+    }
+
+    h2 {
+      font-size: 1.25rem;
+      font-weight: 600;
+      color: var(--text-main);
+      margin-bottom: 4px;
+    }
+
+    .subtitle {
+      font-size: 0.875rem;
+      color: var(--text-secondary);
+    }
+
+    .content {
+      padding: 30px;
+    }
+
+    .amount-display {
+      text-align: center;
+      margin-bottom: 24px;
+      padding: 20px;
+      background: #f9fafb;
+      border-radius: 12px;
+      border: 1px solid #e5e7eb;
+    }
+
+    .amount-label {
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--text-secondary);
+      font-weight: 600;
+      margin-bottom: 4px;
+    }
+
+    .amount-value {
+      font-size: 2.25rem;
+      font-weight: 700;
+      color: var(--text-main);
+    }
+
+    .details-list {
+      margin-bottom: 24px;
+    }
+
+    .detail-item {
+      display: flex;
+      justify-content: space-between;
+      padding: 12px 0;
+      border-bottom: 1px solid #f3f4f6;
+      font-size: 0.95rem;
+    }
+
+    .detail-item:last-child {
+      border-bottom: none;
+    }
+
+    .detail-label {
+      color: var(--text-secondary);
+      font-weight: 500;
+    }
+
+    .detail-value {
+      color: var(--text-main);
+      font-weight: 600;
+    }
+
+    .pay-button {
+      width: 100%;
+      padding: 14px;
+      background: var(--primary-color);
+      color: white;
+      border: none;
+      border-radius: 12px;
+      font-size: 1rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.2s ease;
+      box-shadow: 0 4px 6px -1px rgba(79, 70, 229, 0.2);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .pay-button:hover {
+      background: var(--primary-hover);
+      transform: translateY(-1px);
+      box-shadow: 0 6px 8px -1px rgba(79, 70, 229, 0.3);
+    }
+
+    .pay-button:disabled {
+      background: #9ca3af;
+      cursor: not-allowed;
+      transform: none;
+      box-shadow: none;
+    }
+
+    .status-message {
+      margin-top: 16px;
+      padding: 12px;
+      border-radius: 8px;
+      font-size: 0.875rem;
+      text-align: center;
+      display: none;
+      animation: fadeIn 0.3s ease;
+    }
+
+    .status-success {
+      display: block;
+      background: var(--success-bg);
+      color: var(--success-text);
+      border: 1px solid #a7f3d0;
+    }
+
+    .status-error {
+      display: block;
+      background: var(--error-bg);
+      color: var(--error-text);
+      border: 1px solid #fecaca;
+    }
+
+    .loader {
+      width: 20px;
+      height: 20px;
+      border: 2px solid #ffffff;
+      border-bottom-color: transparent;
+      border-radius: 50%;
+      display: inline-block;
+      box-sizing: border-box;
+      animation: rotation 1s linear infinite;
+    }
+
+    .powered-by {
+      text-align: center;
+      margin-top: 24px;
+      font-size: 0.75rem;
+      color: #9ca3af;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+    }
+
+    .secure-icon {
+      width: 12px;
+      height: 12px;
+      fill: currentColor;
+    }
+
+    @keyframes rotation {
+      0% {
+        transform: rotate(0deg);
+      }
+
+      100% {
+        transform: rotate(360deg);
+      }
+    }
+
+    @keyframes fadeIn {
+      from {
+        opacity: 0;
+        transform: translateY(5px);
+      }
+
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="payment-wrapper">
+    <div class="header">
+      <img src="Vaata-logo.png" alt="Vaata Logo" class="logo" />
+      <h2>Payment Request</h2>
+      <p class="subtitle">Secure transaction via Razorpay</p>
+    </div>
+
+    <div class="content">
+      <div class="amount-display">
+        <div class="amount-label">Total Amount</div>
+        <div class="amount-value">₹<span id="amount">-</span></div>
+      </div>
+
+      <div class="details-list">
+        <div class="detail-item">
+          <span class="detail-label">Order ID</span>
+          <span class="detail-value" id="orderId">-</span>
+        </div>
+        <div class="detail-item">
+          <span class="detail-label">Phone</span>
+          <span class="detail-value" id="phone">-</span>
+        </div>
+      </div>
+
+      <button id="payButton" class="pay-button" onclick="initiatePayment()">
+        <span>Pay Now</span>
+      </button>
+
+      <div id="status" class="status-message"></div>
+
+      <div class="powered-by">
+        <svg class="secure-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+          <path
+            d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4zm0 10.99h7c-.53 4.12-3.28 7.79-7 8.94V12H5V6.3l7-3.11v8.8z" />
+        </svg>
+        Secured by Razorpay • Vaata ERP
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // Get URL parameters
+    const urlParams = new URLSearchParams(window.location.search);
+    const orderId = urlParams.get("order_id");
+    const amount = urlParams.get("amount");
+    const phone = urlParams.get("phone");
+
+    // Display order details
+    document.getElementById("orderId").textContent = orderId || "-";
+    document.getElementById("amount").textContent = amount || "-";
+    document.getElementById("phone").textContent = phone || "-";
+
+    function showStatus(message, type) {
+      const statusDiv = document.getElementById("status");
+      statusDiv.textContent = message;
+      statusDiv.className = "status-message " + (type === "success" ? "status-success" : "status-error");
+    }
+
+    function initiatePayment() {
+      if (!orderId || !amount) {
+        showStatus("Invalid payment details. Link might be broken.", "error");
+        return;
+      }
+
+      const payButton = document.getElementById("payButton");
+      const originalText = payButton.innerHTML;
+
+      payButton.disabled = true;
+      payButton.innerHTML = '<span class="loader"></span> Processing...';
+
+      const options = {
+        key: "YOUR_RAZORPAY_KEY_ID", // Key will be injected or used from env in prod
+        amount: Math.round(parseFloat(amount) * 100), // Convert to paise
+        currency: "INR",
+        name: "Vaata ERP",
+        description: "Order Payment #" + orderId,
+        image: "Vaata-logo.png",
+        order_id: orderId, // Razorpay Order ID from backend
+        handler: function (response) {
+          // Payment successful
+          showStatus("Payment successful! Verifying...", "success");
+          payButton.innerHTML = '<span class="loader"></span> Verifying...';
+
+          // Verify payment with your server
+          verifyPayment(response, payButton, originalText);
+        },
+        prefill: {
+          contact: phone || "",
+        },
+        theme: {
+          color: "#4f46e5",
+        },
+        modal: {
+          ondismiss: function () {
+            payButton.disabled = false;
+            payButton.innerHTML = originalText;
+          },
+        },
+      };
+
+      const rzp = new Razorpay(options);
+      rzp.open();
+
+      rzp.on('payment.failed', function (response) {
+        showStatus("Payment failed: " + response.error.description, "error");
+        payButton.disabled = false;
+        payButton.innerHTML = originalText;
+      });
+    }
+
+    function verifyPayment(paymentResponse, payButton, originalText) {
+      fetch("/api/payment/verify", {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+        },
+        body: JSON.stringify({
+          order_id: paymentResponse.razorpay_order_id,
+          payment_id: paymentResponse.razorpay_payment_id,
+          signature: paymentResponse.razorpay_signature,
+        }),
+      })
+        .then((response) => response.json())
+        .then((data) => {
+          if (data.status === "success") {
+            showStatus(
+              "Payment verified! Your order is confirmed. Redirecting...",
+              "success"
+            );
+            setTimeout(() => {
+              // Optional: Redirect to a success page or close window
+              // window.close();
+            }, 2000);
+          } else {
+            showStatus(
+              "Payment verification failed. Please contact support.",
+              "error"
+            );
+            payButton.disabled = false;
+            payButton.innerHTML = originalText;
+          }
+        })
+        .catch((error) => {
+          console.error("Error:", error);
+          showStatus(
+            "Error verifying payment. Please contact support.",
+            "error"
+          );
+          payButton.disabled = false;
+          payButton.innerHTML = originalText;
+        });
+    }
+  </script>
+</body>
+
+</html>

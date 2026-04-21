@@ -1,0 +1,20 @@
+# Environments
+.env
+.env.*
+node_modules/
+
+# Secrets
+**/*.json
+!package.json
+!composer.json
+!tsconfig.json
+!jsconfig.json
+!app.json
+!package-lock.json
+
+# Specific Secret Files
+VaataERP/server/config/firebase-service-account.json
+
+# OS files
+.DS_Store
+Thumbs.db
